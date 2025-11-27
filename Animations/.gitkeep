@@ -1,0 +1,14 @@
+# Thư mục Animations
+# Chứa các animation clips và controllers:
+# - Player/
+#   - Idle.anim
+#   - Walk.anim
+#   - Run.anim
+# - NPC/
+#   - NPC_Idle.anim
+#   - NPC_Walk.anim
+#   - NPC_Talk.anim
+# - Controllers/
+#   - PlayerAnimator.controller
+#   - NPCAnimator.controller
+
