@@ -209,3 +209,43 @@ Hãy tự do sử dụng và phát triển thêm!
 
 *"Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời." - Giăng 3:16*
 
+
+Bước 1: Cài Unity Hub (bỏ qua nếu đã có)
+📥 Tải tại: https://unity.com/download
+Bước 2: Cài Unity Editor
+Mở Unity Hub
+Vào tab Installs → Click Install Editor
+Chọn Unity 2022.3 LTS → Install
+Bước 3: Tạo Project Unity Mới
+Unity Hub → Projects → New Project
+Chọn template: 3D (Built-in Render Pipeline)
+Project name: JesusLifeGame
+Location: chọn nơi lưu (VD: D:\UnityProjects)
+Click Create Project
+Bước 4: Copy Scripts Vào Project
+Sau khi Unity mở project, làm như sau:
+Mở File Explorer
+Đi đến: D:\Language\Assets\Scripts
+Copy toàn bộ folder Scripts
+Paste vào folder Assets của Unity project mới:
+Đường dẫn: D:\UnityProjects\JesusLifeGame\Assets\
+Bước 5: Import TextMeshPro
+Trong Unity, vào menu Window → TextMeshPro → Import TMP Essential Resources
+Click Import trong popup
+Bước 6: Setup Scene Đơn Giản
+Trong Unity Editor:
+1. 🎮 TẠO PLAYER:   - Menu: GameObject → 3D Object → Capsule   - Đổi tên thành "Player"   - Trong Inspector:     • Add Component → Character Controller     • Add Component → Player Movement (script của mình)     • Tag → chọn "Player"2. 📷 SETUP CAMERA:   - Chọn "Main Camera" trong Hierarchy   - Add Component → Third Person Camera   - Kéo "Player" vào field "Target"3. 🏠 TẠO SÀN:   - GameObject → 3D Object → Plane   - Scale: X=10, Y=1, Z=104. 💾 LƯU SCENE:   - Ctrl + S   - Lưu vào: Assets/Scenes/01_Birth.unity
+Bước 7: CHẠY GAME! ▶️
+Click nút Play (▶️) ở giữa trên cùng
+Dùng WASD hoặc phím mũi tên để di chuyển
+Camera sẽ tự động theo sau nhân vật
+⚡ Tóm Tắt Nhanh
+Bước	Hành động
+1	Tải Unity Hub → Cài Unity 2022.3
+2	Tạo project 3D mới
+3	Copy folder Scripts vào Assets/
+4	Import TextMeshPro
+5	Tạo Capsule → Add CharacterController + PlayerMovement → Tag = Player
+6	Main Camera → Add ThirdPersonCamera → Kéo Player vào Target
+7	Tạo Plane làm sàn
+8	Nhấn Play ▶️
